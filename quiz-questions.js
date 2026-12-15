@@ -161,4 +161,3 @@ window.quizPlanGradeFocus = {
   h10: ["thai", "english", "social"],
   h11: ["gpax"]
 };
-Displaying quiz-questions.js.
