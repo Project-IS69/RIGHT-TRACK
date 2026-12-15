@@ -108,8 +108,9 @@
       h11: { suitable: "ต้องการฝึกกีฬา ศิลปะ หรือดนตรีอย่างจริงจัง", pathways: "วิทยาศาสตร์การกีฬา งานโค้ช ศิลปกรรม และดุริยางคศาสตร์" }
     };
 
-    const activeSetIndex = chooseQuestionSet();
-    const activeQuestions = window.quizQuestionSets[activeSetIndex].questions;
+    const questionSets = Array.isArray(window.quizQuestionSets) ? window.quizQuestionSets : [];
+    const activeSetIndex = questionSets.length > 0 ? chooseQuestionSet() : 0;
+    const activeQuestions = questionSets[activeSetIndex]?.questions || questionSets[0]?.questions || [];
     const answers = {};
 
     function chooseQuestionSet() {
@@ -318,4 +319,3 @@
   </script>
 </body>
 </html>
-Displaying quiz-questions.js.
