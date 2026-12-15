@@ -178,4 +178,3 @@ window.renderQuizTieBreaker = function (options) {
     onResolved(candidates.slice(0, 3), note);
   }
 };
-Displaying quiz-questions.js.
